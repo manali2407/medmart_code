@@ -1,0 +1,28 @@
+  .info-section{
+background: url(../../../public/assets/img/infoBg.jpg);
+
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+
+
+  .feature-box {
+      padding: 20px;
+      color: #fff;
+      text-align: center;
+      height: 100%;
+    }
+    .feature-dark {
+      background: #222;
+      opacity: 0.8;
+    }
+    .feature-blue {
+      background: #1DA7FB;
+    }
+    .feature-box h5 {
+      font-weight: 600;
+    }
+    .feature-box p {
+      margin: 0;
+      font-size: 0.9rem;
+    }

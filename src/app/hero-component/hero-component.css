@@ -1,0 +1,134 @@
+.hero-section {
+  background: #ffffff;
+  text-align: center;
+  padding: 80px 20px;
+  min-height: 550px;
+}
+
+/* .hero-section h1 {
+  font-size: 3rem;
+  font-weight: 800;
+} */
+
+.category-box img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.product-card {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.product-card:hover {
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  max-height: 120px;
+  margin-bottom: 15px;
+}
+
+.info-bar {
+  /* background: #0d6efd; */
+  color: #fff;
+  padding: 10px 0;
+  text-align: center;
+  font-weight: 500;
+}
+ .handwashFloater{
+    width: 300px;
+    position: absolute;
+    right: 0px;
+    bottom: 80px;
+  }
+
+/* Floating Animation */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.hero-section img {
+  position: absolute;
+  /* width: 120px; */
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Individual image positions */
+
+
+
+.img-bottle {
+  right: 8%;
+  bottom: 10%;
+  animation-delay: 2s;
+  width: 500px;
+}
+
+
+
+.trusted-heading {
+
+font-family: "Anton", sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-size: 5rem;
+    color: #333;
+    letter-spacing: -5px;
+    text-align: center;
+  }
+
+
+.btnShop{
+      font-family: Figtree;
+    font-weight: 500;
+
+    font-size: 14px;
+
+    line-height: 21px;
+    letter-spacing: 2.1px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    background: #1DA7FB;
+    border: 0px;
+}
+.maskFloater {
+    animation-delay: 1s;
+    width: 350px;
+    position: absolute;
+    left: 0px;
+    top: 30%;
+  }
+
+  .img-injection {
+     left: 0;
+    top: 10%;
+    animation-delay: 0s;
+    width: 150px;
+}
+.img-medicine {
+  right: 35%;
+  top: 30%;
+  animation-delay: 0s;
+  width: 100px;
+}
+.heroText{
+  background-image: url('../../../public/assets/img/heroText.png');
+
+}

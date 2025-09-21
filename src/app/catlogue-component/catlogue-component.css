@@ -1,0 +1,153 @@
+/* Make carousel indicators round */
+.carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #0d6efd;
+}
+
+.carousel-indicators .active {
+  background-color: #0d6efd;
+  /* Active dot color */
+}
+
+.carousel-indicators {
+  right: 0px;
+
+  top: 30px;
+  left: auto;
+  margin-right: 5%;
+}
+
+.carousel-caption {
+  right: 5%;
+}
+
+.carousel-caption h5 {
+  font-family: Sora;
+  font-weight: 600;
+
+  font-size: 24px;
+
+  line-height: 41.71px;
+  letter-spacing: -1.1px;
+  text-align: right;
+  vertical-align: middle;
+  text-transform: capitalize;
+  color: #1da7fb;
+}
+
+.carousel-caption p {
+  font-family: Sora;
+  font-weight: 400;
+
+  font-size: 24px;
+
+  line-height: 33.6px;
+  letter-spacing: -0.55px;
+  text-align: right;
+  vertical-align: middle;
+  text-transform: capitalize;
+  color: #1a1a1a;
+}
+
+.carousel-caption a {
+  font-family: Figtree;
+  font-weight: 500;
+
+  font-size: 14px;
+
+  line-height: 21.95px;
+  letter-spacing: 2.2px;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+}
+
+.promo-box {
+  position: relative;
+
+  background: #f9f9f9;
+
+  height: 100%;
+}
+
+.promo-box1 {
+  position: relative;
+
+  background: #f9f9f9;
+
+  height: 100%;
+  /* background-image: url(../assets/img/frame22.png); */
+  background-image: url(../../../public/assets/img/frame22.png);
+}
+
+.promoImg1 {
+  position: relative;
+  left: 130px;
+}
+
+.promo-text {
+  position: absolute;
+  bottom: 20px;
+  left: 100px;
+  color: #000;
+  margin-left: 30px;
+}
+
+.promo-text h5 {
+  font-weight: bold;
+}
+
+.promo-text a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
+
+.shop-btn {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.promo-text h6 {
+  font-family: Sora;
+  font-weight: 600;
+
+  font-size: 24px;
+  color: #1da7fb;
+}
+
+.promo-text h5 {
+  font-family: Sora;
+  font-weight: 400;
+
+  font-size: 33.6px;
+
+  line-height: 39.9px;
+  letter-spacing: -0.55px;
+  vertical-align: middle;
+  text-transform: capitalize;
+}
+
+.promo-text a {
+  font-family: Figtree;
+  font-weight: 600;
+
+  font-size: 14px;
+
+  line-height: 21.95px;
+  letter-spacing: 2.2px;
+  text-align: center;
+}
+
+.promo-text1 {
+  position: absolute;
+  top: 20px;
+}

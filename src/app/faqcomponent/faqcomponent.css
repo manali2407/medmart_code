@@ -1,0 +1,50 @@
+
+.faqSection{
+  font-family: Sora;
+}
+
+
+
+.accordion-button::after {
+  background-image: none !important;
+  font-family: "Bootstrap-icons";
+  content: "\F64D";
+  font-size: 1.2rem;
+    color: #1DA7FB;
+  transform: none !important;
+}
+
+.accordion-button:not(.collapsed)::after {
+  content: "\F2EA";
+}
+  .accordion-button::after {
+      content: '\002B';
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #1DA7FB;
+      background-image: none !important;
+      transform: none !important;
+    }
+
+    .accordion-button:not(.collapsed)::after {
+      content: '\2212';
+
+    }
+
+    .accordion-item {
+   margin-bottom: 20px;
+    border: 1px solid #D9D9D9;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 5px 0px;
+
+    }
+
+    .accordion-button {
+      padding: 1rem 1.25rem;
+    }
+
+    .accordion-body {
+      background-color: #f9f9f9;
+      padding: 1rem 1.25rem;
+    }

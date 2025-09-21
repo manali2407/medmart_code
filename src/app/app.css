@@ -1,0 +1,27 @@
+.fontFigtree{
+  font-family: 'Figtree', sans-serif;
+}
+
+
+
+/* Border around the whole ul */
+.custom-tabs {
+  border-bottom: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 5px;
+}
+
+/* Remove background of active pill */
+.custom-tabs .nav-link.active {
+  background-color: transparent !important;
+  color: #000 !important;
+  border-bottom: 2px solid #0d6efd; /* Bootstrap primary color */
+  border-radius: 0;
+}
+
+/* Optional: hover effect */
+.custom-tabs .nav-link:hover {
+  color: #0d6efd;
+}
+
+

@@ -1,0 +1,54 @@
+<section class="py-5 bg-light productsSection">
+  <div class="container">
+    <h2 class="text-center mb-4">Medical & Wellness Products</h2>
+    <p class="fontFigtree text-center">Free Shipping on Orders Over $59 or with Your First Purchase</p>
+<div class="filter-buttons">
+  <button (click)="setFilter('all')" [class.active]="currentFilter() === 'all'">All</button>
+  <button (click)="setFilter('popularItems')" [class.active]="currentFilter() === 'popularItems'">Popular Items</button>
+  <button (click)="setFilter('topRated')" [class.active]="currentFilter() === 'topRated'">Top Rated</button>
+  <button (click)="setFilter('trendingItems')" [class.active]="currentFilter() === 'trendingItems'">Trending Items</button>
+</div>
+
+<div class="portfolio-grid">
+
+  @for (item of filteredItems(); track $index) {
+    <div class="portfolio-item">
+      <img [src]="item.imageUrl" [alt]="item.title">
+     <div style="    background: #353639; padding: 10px;">
+       <h5 style="    font-family: Sora;
+    font-weight: 400;
+
+    font-size: 18px;
+
+    text-align: center;
+
+
+    color: #FFFFFF;
+">{{ item.title }}</h5>
+<p class="m-0" style="font-family: Figtree;
+font-weight: 500;
+
+font-size: 20px;
+
+line-height: 30px;
+
+text-align: center;
+vertical-align: middle;
+color: #1DA7FB;
+">$ {{item.price}} </p>
+
+      </div>
+    </div>
+
+  }
+</div>
+    </div>
+    </section>
+
+
+
+
+
+
+
+
